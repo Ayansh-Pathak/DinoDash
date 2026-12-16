@@ -1,0 +1,6 @@
+{
+  "name": "Dino Dash",
+  "description": "My coding INOVAI Project",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
